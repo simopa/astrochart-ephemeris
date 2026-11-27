@@ -9,11 +9,16 @@ that reads them ships inside the AstroChart plugin.
 
 ## Files
 
-Download from the [`v3.1-data`](../../releases/tag/v3.1-data) release:
+Download from the [`v4.0-data`](../../releases/tag/v4.0-data) release:
 
-| File | Size |
-|------|------|
-| `planets.bin` | ~21.8 MB |
-| `moon.bin` | ~6.7 MB |
+| File | Size | Used by |
+|------|------|---------|
+| `astrochart-table-v4-stazioni.zip` | 67,966,103 bytes | AstroChart 0.2.21 and later |
+| `astrochart-natal-moon-de440-v1.zip` | 39,488,008 bytes | AstroChart 0.2.24 and later |
+| `planets.bin`, `moon.bin` | 38,635,644 bytes together | earlier 0.2 builds |
 
-Integrity hashes in `CHECKSUMS.txt`.
+The plugin downloads the archives on administrator request and verifies
+them before installing. Integrity hashes for the standalone files are in
+`CHECKSUMS.txt`; the hash of the Table archive is in the release notes.
+
+The v3.1 data release was retired on 27 November 2026.
